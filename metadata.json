@@ -1,0 +1,8 @@
+{
+  "name": "NutriQuest",
+  "description": "A gamified dark fantasy RPG nutrition tracking app where healthy eating fuels your character's stats.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
